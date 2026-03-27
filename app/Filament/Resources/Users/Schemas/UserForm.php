@@ -12,6 +12,7 @@ class UserForm
         return $schema
             ->components([
                 EImzo::make('pkcs7')
+                    ->columnSpanFull()
             ]);
     }
 }
